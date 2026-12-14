@@ -69,6 +69,11 @@ An interactive web application is developed using Streamlit to allow users to en
 
 <img width="957" height="353" alt="image" src="https://github.com/user-attachments/assets/0598f3ec-6f54-4ba4-9623-d5f7bb34a735" />
 
+## Live Demo
+
+Try the application here:
+
+https://rain-prediction-system-dycqursm33vwt7bi79ksty.streamlit.app/
 
 ## 🚀 How to Run the Project Locally
 
